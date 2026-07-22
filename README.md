@@ -556,25 +556,6 @@ as moving get one, which keeps the depth the parallax bought. Any key skips it.
 
 ---
 
-## Before you publish
-
-If you fork this and put it online, edit one line first. `src/core/identity.ts` holds a
-placeholder:
-
-```ts
-export const PROJECT_URL = "https://github.com/fcid/fcid"
-```
-
-That URL is sent to third parties in two places where being reachable is the point.
-OpenStreetMap's Nominatim requires an identifying User-Agent with a way to contact whoever is
-making the requests — **a dead link is a policy violation and gets the IP blocked.** And
-FCID's crawler puts it in every request it makes, so an administrator looking at their logs
-can click it and find out who is knocking. That is the deal that makes a self-identifying
-crawler acceptable in the first place.
-
-Both use sites import from that one file, so it is a single line. While you are there, put
-your name in `LICENSE`.
-
 ## Please use this on yourself
 
 This exists to answer *"where has my face ended up online?"* Running face searches against
