@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Bun
+.bun/
+
+# FCID's own caches live in ~/.cache/fcid, but keep these out just in case
+# someone runs with a relocated HOME.
+*.db
+*.db-journal
+*.db-wal
+*.onnx
+*.zip
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs and scratch
+*.log
+tmp/
+scratch/
