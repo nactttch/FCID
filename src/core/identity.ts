@@ -23,7 +23,7 @@ export const PROJECT_NAME = "FCID"
 export const VERSION = "0.1"
 
 /** Where someone who sees FCID in their logs can find out what it is. */
-export const PROJECT_URL = "https://github.com/fcid/fcid"
+export const PROJECT_URL = "https://github.com/nactttch/fcid"
 
 /** User-Agent for API clients that ask for an identifying string, e.g. Nominatim. */
 export function clientUA(): string {
